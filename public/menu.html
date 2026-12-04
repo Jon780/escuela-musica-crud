@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Escuela de Música Armonía - Cursos</title>
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+  <header>
+    <div class="barra">
+      <a class="logo" href="index.html">🎵 Escuela Armonía</a>
+      <nav id="menu">
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="nosotros.html">Nosotros</a></li>
+          <li><a class="activo" href="menu.html">Cursos</a></li>
+          <li><a href="promociones.html">Promociones</a></li>
+          <li><a href="inventario.html">Inventario</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+      </nav>
+      <div>
+        <button onclick="modoOscuro()" title="Modo oscuro">🌙</button>
+        <button id="btn-menu" onclick="abrirMenu()" title="Abrir menú">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section>
+      <h1>Nuestros cursos</h1>
+      <p>Todos los cursos incluyen 8 clases al mes de 1 hora. Puedes empezar sin saber nada de música.</p>
+
+      <div class="tarjetas">
+        <article class="tarjeta">
+          <img src="https://images.unsplash.com/photo-1510915361894-db8b60106cb1?q=80&w=600" alt="Clase de guitarra">
+          <h3>Guitarra</h3>
+          <p>Acordes, ritmos y canciones fáciles para empezar a tocar.</p>
+          <p class="precio">$600 al mes</p>
+        </article>
+
+        <article class="tarjeta">
+          <img src="https://images.unsplash.com/photo-1520523839897-bd0b52f945a0?q=80&w=600" alt="Clase de piano">
+          <h3>Piano</h3>
+          <p>Lectura de partituras, escalas y piezas sencillas.</p>
+          <p class="precio">$700 al mes</p>
+        </article>
+
+        <article class="tarjeta">
+          <img src="https://images.unsplash.com/photo-1612225330812-01a9c6b355ec?q=80&w=600" alt="Clase de violín">
+          <h3>Violín</h3>
+          <p>Postura, afinación y primeras melodías.</p>
+          <p class="precio">$750 al mes</p>
+        </article>
+
+        <article class="tarjeta">
+          <img src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?q=80&w=600" alt="Clase de canto">
+          <h3>Canto</h3>
+          <p>Respiración, técnica vocal y práctica con coro.</p>
+          <p class="precio">$550 al mes</p>
+        </article>
+
+        <article class="tarjeta">
+          <img src="https://images.unsplash.com/photo-1519892300165-cb5542fb47c7?q=80&w=600" alt="Clase de batería">
+          <h3>Batería</h3>
+          <p>Coordinación, ritmos básicos y tocar con canciones.</p>
+          <p class="precio">$800 al mes</p>
+        </article>
+
+        <article class="tarjeta">
+          <img src="https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?q=80&w=600" alt="Clase de ukelele">
+          <h3>Ukelele</h3>
+          <p>Ideal para niños y para quien quiere un instrumento fácil.</p>
+          <p class="precio">$450 al mes</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Escuela de Música Armonía - Proyecto escolar</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

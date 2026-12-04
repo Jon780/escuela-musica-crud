@@ -1,0 +1,359 @@
+/* Estilos - Escuela de Música Armonía */
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  font-size: 17px;
+  line-height: 1.6;
+  background-color: #f5f2fa;
+  color: #222;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+a {
+  color: #4a2c82;
+}
+
+h1, h2, h3 {
+  color: #4a2c82;
+  margin-bottom: 10px;
+}
+
+p {
+  margin-bottom: 12px;
+}
+
+/* Encabezado y menú */
+header {
+  background-color: #4a2c82;
+  padding: 10px 20px;
+  position: relative;
+}
+
+.barra {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  color: white;
+  font-size: 22px;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  padding: 8px 14px;
+  display: block;
+}
+
+nav a:hover,
+nav a.activo {
+  background-color: #f2a900;
+  color: #222;
+}
+
+button {
+  background-color: transparent;
+  color: white;
+  border: 2px solid white;
+  padding: 6px 10px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+#btn-menu {
+  display: none;
+}
+
+/* Contenido */
+main {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+section {
+  margin-bottom: 30px;
+}
+
+.portada {
+  background-color: #4a2c82;
+  color: white;
+  text-align: center;
+  padding: 30px 20px;
+  animation: aparecer 1s;
+}
+
+.portada h1 {
+  color: white;
+}
+
+.boton {
+  display: inline-block;
+  background-color: #f2a900;
+  color: #222;
+  padding: 10px 20px;
+  text-decoration: none;
+  font-weight: bold;
+  border: none;
+  cursor: pointer;
+}
+
+/* Tarjetas con flexbox */
+.tarjetas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.tarjeta {
+  background-color: white;
+  border: 1px solid #ccc;
+  padding: 15px;
+  flex: 1 1 250px;
+}
+
+/* Galería con grid */
+.galeria {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 10px;
+}
+
+.portada img,
+.tarjeta img,
+.galeria img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  margin-bottom: 10px;
+}
+
+.dos-columnas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+aside {
+  background-color: white;
+  border-left: 5px solid #f2a900;
+  padding: 15px;
+  flex: 1 1 200px;
+}
+
+/* Formulario */
+form {
+  background-color: white;
+  border: 1px solid #ccc;
+  padding: 20px;
+  max-width: 600px;
+}
+
+label {
+  display: block;
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+input, select, textarea {
+  width: 100%;
+  padding: 8px;
+}
+
+footer {
+  background-color: #4a2c82;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
+
+/* Modo oscuro */
+body.oscuro {
+  background-color: #1a1625;
+  color: #eee;
+}
+
+body.oscuro h1,
+body.oscuro h2,
+body.oscuro h3,
+body.oscuro main a {
+  color: #ffc83d;
+}
+
+body.oscuro .tarjeta,
+body.oscuro aside,
+body.oscuro form {
+  background-color: #2b2540;
+}
+
+body.oscuro .boton {
+  color: #222;
+}
+
+/* Animación */
+@keyframes aparecer {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+/* Responsivo */
+@media (max-width: 800px) {
+  #btn-menu {
+    display: inline-block;
+  }
+
+  nav {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background-color: #4a2c82;
+    z-index: 5;
+  }
+
+  nav.abierto {
+    display: block;
+  }
+
+  nav ul {
+    flex-direction: column;
+  }
+
+  .galeria {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+
+/* Inventario (CRUD) */
+.mensaje {
+  padding: 10px 15px;
+  margin-bottom: 15px;
+  border-left: 5px solid #2e7d32;
+  background-color: #e3f4e4;
+  color: #1b5e20;
+}
+
+.mensaje.error {
+  border-left-color: #b3261e;
+  background-color: #fbe4e2;
+  color: #8c1d18;
+}
+
+.botones-form {
+  margin-top: 15px;
+}
+
+.botones-form button {
+  margin-right: 8px;
+}
+
+.boton-gris {
+  background-color: #6b6b6b;
+  color: white;
+}
+
+.boton-rojo {
+  background-color: #b3261e;
+  color: white;
+}
+
+.busqueda {
+  background-color: white;
+  border: 1px solid #ccc;
+  padding: 15px;
+  margin-bottom: 15px;
+  max-width: 600px;
+}
+
+.busqueda-fila {
+  display: flex;
+  gap: 8px;
+}
+
+.busqueda-fila input {
+  flex: 1;
+}
+
+.tabla-contenedor {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: white;
+}
+
+th, td {
+  border: 1px solid #ccc;
+  padding: 8px 10px;
+  text-align: left;
+}
+
+th {
+  background-color: #4a2c82;
+  color: white;
+}
+
+td button {
+  padding: 4px 8px;
+  font-size: 14px;
+  margin-right: 4px;
+  border: none;
+  cursor: pointer;
+}
+
+.btn-editar {
+  background-color: #f2a900;
+  color: #222;
+}
+
+.btn-eliminar {
+  background-color: #b3261e;
+  color: white;
+}
+
+body.oscuro .busqueda,
+body.oscuro table {
+  background-color: #2b2540;
+}
+
+body.oscuro th,
+body.oscuro td {
+  border-color: #4a4560;
+}
+
+body.oscuro .mensaje {
+  background-color: #1f3a21;
+  color: #c8f0ca;
+}
+
+body.oscuro .mensaje.error {
+  background-color: #4a1f1c;
+  color: #ffd4d0;
+}

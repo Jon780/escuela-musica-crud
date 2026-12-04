@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Escuela de Música Armonía - Inventario</title>
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+  <header>
+    <div class="barra">
+      <a class="logo" href="index.html">🎵 Escuela Armonía</a>
+      <nav id="menu">
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="nosotros.html">Nosotros</a></li>
+          <li><a href="menu.html">Cursos</a></li>
+          <li><a href="promociones.html">Promociones</a></li>
+          <li><a class="activo" href="inventario.html">Inventario</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+      </nav>
+      <div>
+        <button onclick="modoOscuro()" title="Modo oscuro">🌙</button>
+        <button id="btn-menu" onclick="abrirMenu()" title="Abrir menú">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section>
+      <h1>Inventario de instrumentos</h1>
+      <p>Aquí se administran los instrumentos que la escuela tiene disponibles para sus clases.</p>
+
+      <div id="mensaje" class="mensaje" role="status" hidden></div>
+
+      <form id="formulario" novalidate>
+        <h2 id="titulo-formulario">Registrar instrumento</h2>
+
+        <label for="nombre">Nombre del instrumento</label>
+        <input type="text" id="nombre" maxlength="150" placeholder="Ej. Guitarra acústica">
+
+        <label for="categoria">Categoría</label>
+        <input type="text" id="categoria" list="lista-categorias" maxlength="100" placeholder="Ej. Cuerda">
+        <datalist id="lista-categorias">
+          <option value="Cuerda">
+          <option value="Teclado">
+          <option value="Percusión">
+          <option value="Viento">
+          <option value="Accesorio">
+        </datalist>
+
+        <label for="marca">Marca</label>
+        <input type="text" id="marca" maxlength="100" placeholder="Ej. Yamaha">
+
+        <label for="anio">Año de adquisición</label>
+        <input type="number" id="anio" placeholder="Ej. 2024">
+
+        <label for="cantidad">Cantidad disponible</label>
+        <input type="number" id="cantidad" placeholder="Ej. 5">
+
+        <p class="botones-form">
+          <button type="submit" id="btn-guardar" class="boton">Guardar</button>
+          <button type="button" id="btn-limpiar" class="boton boton-gris">Limpiar</button>
+        </p>
+      </form>
+    </section>
+
+    <section>
+      <h2>Instrumentos registrados</h2>
+
+      <div class="busqueda">
+        <label for="buscar-id">Buscar por ID</label>
+        <div class="busqueda-fila">
+          <input type="number" id="buscar-id" placeholder="Ej. 1">
+          <button type="button" id="btn-buscar" class="boton">Buscar</button>
+          <button type="button" id="btn-todos" class="boton boton-gris">Ver todos</button>
+        </div>
+      </div>
+
+      <div class="tabla-contenedor">
+        <table id="tabla-instrumentos">
+          <thead>
+            <tr>
+              <th>ID</th>
+              <th>Nombre</th>
+              <th>Categoría</th>
+              <th>Marca</th>
+              <th>Año</th>
+              <th>Cantidad</th>
+              <th>Acciones</th>
+            </tr>
+          </thead>
+          <tbody id="cuerpo-tabla"></tbody>
+        </table>
+      </div>
+      <p id="total"></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Escuela de Música Armonía - Proyecto escolar</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

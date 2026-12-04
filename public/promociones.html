@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Escuela de Música Armonía - Promociones</title>
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+  <header>
+    <div class="barra">
+      <a class="logo" href="index.html">🎵 Escuela Armonía</a>
+      <nav id="menu">
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="nosotros.html">Nosotros</a></li>
+          <li><a href="menu.html">Cursos</a></li>
+          <li><a class="activo" href="promociones.html">Promociones</a></li>
+          <li><a href="inventario.html">Inventario</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+      </nav>
+      <div>
+        <button onclick="modoOscuro()" title="Modo oscuro">🌙</button>
+        <button id="btn-menu" onclick="abrirMenu()" title="Abrir menú">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section>
+      <h1>Promociones</h1>
+      <p>Aprovecha nuestras ofertas y empieza a estudiar música a mejor precio.</p>
+
+      <div class="tarjetas">
+        <article class="tarjeta promo">
+          <span class="etiqueta">Nuevos alumnos</span>
+          <h3>Inscripción gratis</h3>
+          <p>Si te inscribes este mes no pagas la inscripción.</p>
+          <a class="boton" href="contacto.html">Lo quiero</a>
+        </article>
+
+        <article class="tarjeta promo">
+          <span class="etiqueta">Para hermanos</span>
+          <h3>20% de descuento</h3>
+          <p>Si se inscriben dos hermanos, el segundo tiene 20% de descuento.</p>
+          <a class="boton" href="contacto.html">Lo quiero</a>
+        </article>
+
+        <article class="tarjeta promo">
+          <span class="etiqueta">Dos cursos</span>
+          <h3>2 x 1.5</h3>
+          <p>Toma dos instrumentos y paga solo uno y medio.</p>
+          <a class="boton" href="contacto.html">Lo quiero</a>
+        </article>
+      </div>
+    </section>
+
+    <aside>
+      <h3>Importante</h3>
+      <p>Las promociones no se pueden combinar y son válidas hasta fin de año.</p>
+    </aside>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Escuela de Música Armonía - Proyecto escolar</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
